@@ -2,7 +2,7 @@
 
 # SAR-Learning：SAR 学习资料与笔记
 
-从零学习合成孔径雷达，逐步理解海面风场反演。
+从零学习合成孔径雷达，记录学习过程与资料。
 
 [仓库简介](#about) · [入门资料](#resources)
 
@@ -12,7 +12,7 @@
 
 ## 仓库简介
 
-本仓库用于整理 SAR（Synthetic Aperture Radar，合成孔径雷达）的学习资料与个人笔记，聚焦 **海上风电场 SAR 图像风场反演** 方向。
+本仓库用于整理 SAR（Synthetic Aperture Radar，合成孔径雷达）的学习资料与个人笔记。
 
 <a id="resources"></a>
 
