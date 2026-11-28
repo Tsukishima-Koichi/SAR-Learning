@@ -1,6 +1,6 @@
 <div align="center">
 
-# SAR-Learning：一个本科生的 SAR 学习笔记
+# SAR-Learning：SAR 学习资料与笔记
 
 从零学习合成孔径雷达，逐步理解海面风场反演。
 
@@ -12,7 +12,7 @@
 
 ## 仓库简介
 
-本仓库用于整理 SAR（Synthetic Aperture Radar，合成孔径雷达）的学习资料与个人笔记，围绕毕业设计 **“面向海上风电场的 SAR 图像风场反演”** 逐步展开。
+本仓库用于整理 SAR（Synthetic Aperture Radar，合成孔径雷达）的学习资料与个人笔记，聚焦 **海上风电场 SAR 图像风场反演** 方向。
 
 <a id="resources"></a>
 
